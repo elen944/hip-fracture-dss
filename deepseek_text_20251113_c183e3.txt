@@ -1,0 +1,17 @@
+hip-fracture-dss/
+├── public/
+│   └── index.html
+├── src/
+│   ├── components/
+│   │   ├── Questionnaire.js
+│   │   ├── Question.js
+│   │   └── TreatmentPlan.js
+│   ├── data/
+│   │   └── knowledgeBase.json
+│   ├── utils/
+│   │   └── questionEngine.js
+│   ├── styles/
+│   │   └── App.css
+│   └── App.js
+├── package.json
+└── vercel.json
